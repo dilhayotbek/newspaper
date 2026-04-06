@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Newspaper</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>📰 Student Newspaper</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <button onclick="adminLogin()" id="login-btn">Admin</button>
+        <button onclick="logout()" id="logout-btn" style="display:none;">Logout</button>
+
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+</header>
+
+<main class="container">
+
+<!-- ADMIN PANEL -->
+<div id="admin-panel" style="display:none;">
+    <section class="form-section">
+        <h2>Add News</h2>
+        <input type="text" id="title" placeholder="News title">
+        <textarea id="content" placeholder="Write your news..."></textarea>
+        <input type="text" id="image" placeholder="Image URL (optional)">
+        <button onclick="addNews()">Publish</button>
+    </section>
+</div>
+
+<!-- BREAKING NEWS SLIDER -->
+<section class="slider">
+    <div id="slider"></div>
+</section>
+
+<!-- NEWS GRID -->
+<section class="news-grid" id="news-list"></section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
